@@ -1,0 +1,16 @@
+[package]
+name = "jsonpatch"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.89"
+license = "MIT"
+authors = ["Bindles"]
+description = "RFC 6902 JSON Patch parsing and application with typed operations, shaped like Python's jsonpatch package."
+repository = "https://github.com/Bindles/jsonpatch"
+homepage = "https://bindles-rust-ports-7k5h3q.freebuff.site/docs/jsonpatch"
+readme = "README.md"
+keywords = ["rustports", "rust", "python"]
+categories = ["development-tools"]
+
+[dependencies]
+serde_json = { version = "1" }
